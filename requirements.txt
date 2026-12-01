@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn
+umap-learn
+joblib
+matplotlib
+opencv-python-headless
+ipython
+jupyterlab
